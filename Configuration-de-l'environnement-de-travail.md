@@ -17,8 +17,11 @@ Nous allons faire le même procéder que pour git nous allons check la version d
 [Output]
 v22.18.0
 ```
-## Installation de NPM
-Pour installer npm vous avez juste besoin d'écrire `npm install -g npm` dans l'inviter de commande puis vous faites entrée et c'est sensé charger un moment puis vous dire que npm est installer 
+## npm
+Pour npm c'est inclus dans node donc pas besoin de l'installer
 
-
-
+## Les versions
+* Git = git version 2.50.1.windows.1
+* Node = v22.18.0
+* npm = 11.5.2
+* Webstorm = Webstorm 2025.2
